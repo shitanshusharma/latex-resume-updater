@@ -1,0 +1,49 @@
+{
+  "name": "latex-resume-updater",
+  "version": "1.0.0",
+  "description": "AI-powered LaTeX resume optimization tool that tailors resumes to specific job descriptions while preserving formatting",
+  "type": "module",
+  "keywords": [
+    "latex",
+    "resume",
+    "ai",
+    "openai",
+    "tailwind",
+    "react",
+    "vite"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://github.com/your-username/latex-resume-updater#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/latex-resume-updater.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/latex-resume-updater/issues"
+  },
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "clean": "rm -rf dist node_modules/.vite"
+  },
+  "dependencies": {
+    "lucide-react": "^0.542.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13",
+    "vite": "^7.1.4"
+  }
+}
