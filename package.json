@@ -14,13 +14,13 @@
   ],
   "author": "Your Name",
   "license": "MIT",
-  "homepage": "https://github.com/your-username/latex-resume-updater#readme",
+  "homepage": "https://github.com/YOUR_USERNAME/latex-resume-updater#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/latex-resume-updater.git"
+    "url": "git+https://github.com/YOUR_USERNAME/latex-resume-updater.git"
   },
   "bugs": {
-    "url": "https://github.com/your-username/latex-resume-updater/issues"
+    "url": "https://github.com/YOUR_USERNAME/latex-resume-updater/issues"
   },
   "scripts": {
     "start": "vite",
